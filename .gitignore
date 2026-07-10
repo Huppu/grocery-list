@@ -1,0 +1,19 @@
+# Python virtual environment
+.venv/
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# Secrets / local config (load-bearing from Phase 4)
+.env
+config.local.*
+
+# Build artifacts (PyInstaller, Phase 2b)
+build/
+dist/
+*.spec
+
+# OS / editor cruft
+.vscode/
+Thumbs.db
